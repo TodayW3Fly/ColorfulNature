@@ -29,7 +29,7 @@ li a:hover:not(.active) {
 }
 
 head {
-  background-image: url('img_girl.jpg');
+  background-image: url('images/BannerImage.jpg');
   background-repeat: no-repeat;
   background-attachment: fixed;  
   background-size: cover;
